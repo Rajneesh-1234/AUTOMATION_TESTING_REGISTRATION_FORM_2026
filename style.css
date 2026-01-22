@@ -1,0 +1,148 @@
+/* ---------- Global ---------- */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  background: linear-gradient(135deg, #b8ebff, #46fc70);
+  padding: 30px;
+  margin: 0;
+}
+
+/* ---------- Headings ---------- */
+h1 {
+  text-align: center;
+  color: black;
+  margin-bottom: 10px;
+  text-transform: uppercase;
+  text-decoration: underline;
+}
+
+h2 {
+  text-align: center;
+  color: #4a4a4a;
+  margin-bottom: 20px;
+}
+
+/* ---------- Form Container ---------- */
+form {
+  background: #ffffff;
+  padding: 30px;
+  max-width: 1200px;
+  margin: auto;
+  border-radius: 15px;
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.25);
+}
+
+/* ---------- Section ---------- */
+.section {
+  margin-top: 40px;
+  padding-top: 25px;
+  border-top: 3px dashed #dcdcdc;
+}
+
+/* ---------- Layout ---------- */
+.row {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+}
+
+/* ---------- Fields ---------- */
+.field {
+  width: 30%;
+  padding: 12px;
+  position: relative;
+}
+
+/* ---------- Labels ---------- */
+label {
+  font-weight: 600;
+  color: #555;
+  margin-bottom: 5px;
+  display: block;
+}
+
+/* ---------- Inputs ---------- */
+input,
+select {
+  width: 100%;
+  padding: 10px 12px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  font-size: 14px;
+  transition: all 0.3s ease;
+  background: #fafafa;
+}
+
+/* ---------- Input Focus ---------- */
+input:focus,
+select:focus {
+  outline: none;
+  border-color: #667eea;
+  box-shadow: 0 0 6px rgba(102, 126, 234, 0.5);
+  background: #fff;
+}
+
+/* ---------- File Input ---------- */
+input[type="file"] {
+  padding: 6px;
+  background: #fff;
+}
+
+/* ---------- Radio & Checkbox ---------- */
+input[type="radio"],
+input[type="checkbox"] {
+  width: auto;
+  margin-right: 6px;
+}
+
+/* ---------- Section Hover Effect ---------- */
+.section:hover {
+  background: #f9f9ff;
+  border-radius: 10px;
+  transition: 0.3s;
+}
+
+/* ---------- Buttons ---------- */
+.center {
+  text-align: center;
+  margin-top: 30px;
+}
+
+button {
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  color: #fff;
+  border: none;
+  padding: 12px 30px;
+  font-size: 16px;
+  border-radius: 30px;
+  cursor: pointer;
+  margin: 10px;
+  transition: all 0.3s ease;
+}
+
+/* ---------- Button Hover ---------- */
+button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.3);
+}
+
+/* ---------- Reset Button ---------- */
+#resetBtn {
+  background: linear-gradient(135deg, #ff758c, #ff7eb3);
+}
+
+/* ---------- Responsive ---------- */
+@media (max-width: 900px) {
+  .field {
+    width: 45%;
+  }
+}
+
+@media (max-width: 600px) {
+  .field {
+    width: 100%;
+  }
+}
